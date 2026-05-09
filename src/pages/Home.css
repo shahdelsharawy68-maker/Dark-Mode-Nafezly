@@ -1,0 +1,61 @@
+.home-page {
+  padding-top: 70px;
+}
+
+.hero {
+  background-color: var(--card-bg);
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.25rem;
+  color: var(--text);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.8;
+  color: var(--text);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.section-header p {
+  font-size: 1rem;
+  opacity: 0.7;
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 55vh;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .section-header h2 {
+    font-size: 2rem;
+  }
+}
